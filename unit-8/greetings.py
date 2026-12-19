@@ -1,0 +1,6 @@
+print("Hello,Africa")
+print("Africa's Technological Ecosystem is Growing Rapidly")
+print("Nigeria:Fintech and Software development")
+print("Kenya:Mobile payments")
+print("South Africa: AI and cybersecurity")
+print("Egypt:AI and digital infrastructure")
