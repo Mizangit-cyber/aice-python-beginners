@@ -5,5 +5,5 @@ print(len(age))
 print(f"""My Name Is
  Name:{name}And it has {len(name)} Letters""")
 
-print(name.upper())
+print(name.title())
 print(age.lower())
